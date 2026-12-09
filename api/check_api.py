@@ -1,6 +1,6 @@
 import httpx
 
-BASE_URL = "http://localhost:8000"
+BASE_URL = "http://13.49.243.155:8000"
 
 # The requests Hugo will send: the method, the path, and the JSON body (None for a GET)
 checks = [

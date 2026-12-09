@@ -225,3 +225,7 @@ def estimate(flat: Flat):
         "price_m2": price_m2,
         "price_eur": price_m2 * flat.surface_m2,
     }
+
+@app.get("/health", tags=["Welcome"])
+def health():
+    return {"status": "ok"}
